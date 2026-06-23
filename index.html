@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Emrakel Burger Pizza & Cocktail House Menu</title>
+    <meta
+      name="description"
+      content="QR scan digital menu for Emrakel Burger Pizza & Cocktail House."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-shell">
+        <div class="brand-block">
+          <p class="kicker" data-i18n="kicker">QR Scan Menu</p>
+          <h1>Emrakel Burger Pizza & Cocktail House</h1>
+          <p class="tagline" data-i18n="tagline">
+            Fresh burgers, hot pizza, bright cocktails, and quick service.
+          </p>
+        </div>
+
+        <div class="header-panel" aria-label="Restaurant details">
+          <span data-i18n="openNow">Open today</span>
+          <strong>10:00 AM - 11:00 PM</strong>
+          <small data-i18n="tapHint">Tap a category or search your favorite item.</small>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="toolbar" aria-label="Menu controls">
+        <label class="field">
+          <span data-i18n="language">Language</span>
+          <select id="languageSelect" aria-label="Choose menu language">
+            <option value="en">English</option>
+            <option value="am">አማርኛ</option>
+            <option value="om">Afaan Oromo</option>
+            <option value="ti">ትግርኛ</option>
+          </select>
+        </label>
+
+        <label class="field search-field">
+          <span data-i18n="search">Search menu</span>
+          <input id="searchInput" type="search" placeholder="Search burgers, pizza..." />
+        </label>
+      </section>
+
+      <nav class="category-tabs" aria-label="Menu categories" id="categoryTabs"></nav>
+
+      <section class="summary-strip" aria-label="Menu highlights">
+        <article>
+          <span data-i18n="highlightFresh">Freshly prepared</span>
+          <strong data-i18n="highlightFreshText">Made after you order</strong>
+        </article>
+        <article>
+          <span data-i18n="highlightFamily">Family friendly</span>
+          <strong data-i18n="highlightFamilyText">Combos for groups</strong>
+        </article>
+        <article>
+          <span data-i18n="highlightFast">Quick to choose</span>
+          <strong data-i18n="highlightFastText">Search and filter instantly</strong>
+        </article>
+      </section>
+
+      <section class="menu-area">
+        <div class="section-heading">
+          <div>
+            <p class="kicker" data-i18n="menuLabel">Menu</p>
+            <h2 id="activeCategoryTitle">All Items</h2>
+          </div>
+          <p id="itemCount" class="item-count"></p>
+        </div>
+
+        <div id="menuGrid" class="menu-grid" aria-live="polite"></div>
+        <p id="emptyState" class="empty-state" hidden data-i18n="emptyState">
+          No menu items match your search.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footerNote">
+        Prices are shown in ETB. Please ask our team about allergies or special requests.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
